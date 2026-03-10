@@ -1,0 +1,1 @@
+Milk overflow during boiling is a common household problem that leads to wastage and safety risks. This project proposes an IoT-based milk overflow prevention system using an ultrasonic sensor and NodeMCU (ESP8266). The sensor detects the rising milk level and sends real-time alerts through a buzzer and Wi-Fi notification, helping users prevent spillage.
